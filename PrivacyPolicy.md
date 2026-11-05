@@ -2,114 +2,201 @@
 # Privacy Policy
 
 **Effective Date:** July 7, 2025  
-**Last Updated:** July 7, 2025
+**Last Updated:** November 5, 2026
 
 ## 1. Introduction
 
-This Privacy Policy describes how SOS Alert ("we," "our," or "us") collects, uses, and protects your information when you use our mobile application (the "App"). Our App allows trusted users to send priority notifications that can bypass silent mode and Do Not Disturb settings.
+This Privacy Policy describes how SOS Alert ("we," "our," or "us") collects, uses, shares, and protects your information when you use our mobile application (the "App").
+
+SOS Alert enables users to send emergency notifications to trusted contacts, including priority alerts designed to bypass Silent Mode and Do Not Disturb settings where supported by the operating system.
+
+The App also offers optional location sharing, allowing users to include their location in emergency alerts so trusted contacts can identify where assistance may be needed.
 
 ## 2. Information We Collect
 
 ### 2.1 Personal Information
-- **Contact Information:** We access your device's contact list to enable you to select trusted contacts who can send priority notifications.
-- **Phone Number:** We collect your phone number for account verification and to enable notification services.
+
+- **Contact Information:** We access your device's contact list, with your permission, to enable you to select and manage trusted contacts.
+- **Phone Number:** We collect your phone number for account verification, authentication, and notification services.
 
 ### 2.2 Device Information
-- **Notification Data:** We access notification permissions to manage and deliver priority notifications.
-- **Device Identifiers:** We collect device-specific identifiers to ensure proper app functionality.
+
+- **Notification Data:** We use notification permissions to deliver and manage priority alerts.
+- **Device Identifiers:** We collect device-specific identifiers required for authentication, push notifications, and application functionality.
 
 ### 2.3 Usage Information
-- **App Usage Data:** We collect information about how you use the App, including features accessed and settings configured.
-- **Notification Logs:** We maintain logs of priority notifications sent and received for service reliability.
+
+- **App Usage Data:** We collect information about features accessed and settings configured to maintain and improve the App.
+- **Notification Logs:** We maintain records of priority notifications sent and received for service reliability, troubleshooting, and security.
+
+### 2.4 Location Information
+
+SOS Alert may access and process your device's location information when you grant location permission and enable location sharing.
+
+This may include:
+
+- **Precise Location:** GPS coordinates or other location information identifying your geographical position.
+- **Approximate Location:** A less precise geographical location, depending on your device settings and available location services.
+- **Location Shared in Alerts:** Your location may be included in SOS notifications sent through the App, home-screen widgets, Quick Send features, or supported device shortcuts.
+
+**Purpose of Location Access:**
+
+Location information is used to help trusted contacts identify your location during an emergency, allowing them to respond or provide assistance.
+
+When location sharing is enabled, an SOS alert may include your geographical coordinates or a map link.
+
+**User Control:**
+
+Location sharing is optional. You can control location permissions through your device settings and available App settings.
+
+Disabling location access prevents the App from obtaining new location information through that permission, but may limit location-sharing functionality.
 
 ## 3. How We Use Your Information
 
-We use the collected information to:
-- Enable trusted contacts to send priority notifications
-- Verify user identity and prevent unauthorized access
-- Maintain and improve App functionality
-- Provide customer support
-- Ensure service security and prevent abuse
+We use collected information to:
+
+- Enable communication and emergency alerts between trusted contacts.
+- Verify user identities and prevent unauthorized access.
+- Share your location with the trusted contacts receiving location-enabled SOS alerts.
+- Deliver priority notifications and maintain notification reliability.
+- Maintain and improve application functionality.
+- Provide customer support.
+- Protect the App against misuse, fraud, and unauthorized activity.
 
 ## 4. Permissions Required
 
 ### 4.1 Contacts Permission
-- **Purpose:** To allow you to select trusted contacts who can send priority notifications
-- **Data Handling:** Contact information is processed locally on your device and only shared with our servers in encrypted form for trusted contact verification
 
-### 4.2 Notification Access
-- **Purpose:** To manage priority notifications and bypass Do Not Disturb settings
-- **Scope:** We can read, modify, and generate notifications as required for core functionality
+**Purpose:** Allow you to select, add, and manage trusted contacts.
 
-### 4.3 Phone Permission
-- **Purpose:** For account verification and emergency notification services
-- **Usage:** Phone number is used solely for authentication and service delivery
+**Data Handling:** Contact information is processed locally on your device and shared with our servers as necessary for trusted contact verification, using encrypted transmission.
+
+### 4.2 Notification Permission
+
+**Purpose:** Deliver emergency notifications and priority alerts.
+
+**Scope:** The App uses supported operating-system notification capabilities to display, manage, and deliver emergency notifications.
+
+### 4.3 Phone Number and Authentication
+
+**Purpose:** Verify user identity and enable account-related services.
+
+**Usage:** Your phone number is used for authentication and service delivery.
+
+### 4.4 Location Permission
+
+**Purpose:** Enable optional location sharing during emergency alerts.
+
+**Data Access:** Depending on the permission granted, SOS Alert may access precise or approximate device location.
+
+**Data Usage:** Location information may be attached to SOS alerts and shared with the trusted contacts receiving those alerts.
+
+**User Consent:** Location access is subject to the permissions and controls provided by your device operating system.
+
+**Optional Permission:** Users may deny or revoke location permission. Core SOS messaging functions may remain available without location information, subject to the App's technical requirements.
 
 ## 5. Data Sharing and Disclosure
 
-We do not sell, trade, or rent your personal information to third parties. We may share information in the following circumstances:
+We do not sell, trade, or rent your personal information to third parties.
 
-- **With Trusted Contacts:** Only the minimal information necessary to deliver priority notifications
-- **Legal Compliance:** When required by law or to protect our rights and safety
-- **Service Providers:** With trusted third-party services that help us operate the App (under strict confidentiality agreements)
+We may share information in the following circumstances:
+
+- **Trusted Contacts:** Information necessary to deliver emergency notifications, including your phone number or other account information as applicable, and your location when location sharing is enabled.
+- **Location Sharing:** Location information included in an SOS alert is made available to the intended recipients of that alert.
+- **Service Providers:** Third-party service providers may process information on our behalf to support authentication, notification delivery, infrastructure, and other application services.
+- **Legal Compliance:** We may disclose information when required by applicable law or when necessary to protect legal rights, safety, and security.
+
+Trusted contacts receiving an SOS alert may be able to view location information associated with that alert.
 
 ## 6. Data Security
 
-We implement appropriate technical and organizational measures to protect your information, including:
-- Encryption of data in transit and at rest
-- Access controls and authentication measures
-- Regular security assessments and updates
-- Secure server infrastructure
+We implement technical and organizational measures intended to protect your information, including:
+
+- Encryption of information in transit and at rest, where applicable.
+- Authentication and access-control mechanisms.
+- Security maintenance and application updates.
+- Secure infrastructure and restricted access to personal information.
+
+No method of electronic transmission or storage can guarantee absolute security.
 
 ## 7. Data Retention
 
-- **Contact Information:** Retained while you use the App and for 30 days after account deletion
-- **Notification Logs:** Retained for 90 days for service reliability and troubleshooting
-- **Account Data:** Deleted within 30 days of account closure upon request
+We retain information according to its purpose and applicable retention requirements.
+
+- **Contact Information:** Retained while you use the App and for up to 30 days following account deletion.
+- **Notification Logs:** Retained for up to 90 days for service reliability and troubleshooting.
+- **Account Data:** Deleted within 30 days following account closure upon request, subject to applicable legal requirements.
+- **Location Information:** Location information included in an emergency alert may be retained as part of the associated alert record. Its retention and deletion follow the applicable alert-data retention practices. Location information shared with trusted contacts may remain accessible to those recipients independently of our systems.
 
 ## 8. Your Rights and Choices
 
-You have the right to:
-- **Access:** Request information about the data we collect
-- **Correction:** Update or correct your personal information
-- **Deletion:** Request deletion of your personal information
-- **Restriction:** Limit how we use your information
-- **Portability:** Receive a copy of your data in a structured format
+Depending on applicable law, you may have the right to:
+
+- **Access:** Request information about personal data we maintain.
+- **Correction:** Request corrections to inaccurate information.
+- **Deletion:** Request deletion of your personal information.
+- **Restriction:** Request restrictions on certain processing activities.
+- **Portability:** Request an available copy of your personal information in a structured format.
 
 ### 8.1 Managing Permissions
-You can manage app permissions through your device settings at any time. Note that disabling certain permissions may limit App functionality.
+
+You may manage Contacts, Notifications, and Location permissions through your device settings.
+
+Disabling permissions may limit certain application features.
+
+### 8.2 Managing Location Sharing
+
+You may disable location sharing through supported App settings or revoke location permission in your device settings.
+
+Previously delivered SOS alerts containing your location may remain visible to recipients.
 
 ## 9. Children's Privacy
 
-Our App is not intended for use by children under 13 years of age. We do not knowingly collect personal information from children under 13.
+SOS Alert is not intended for children under 13 years of age.
+
+We do not knowingly collect personal information from children under 13. If we discover that such information has been collected without appropriate authorization, we will take steps to delete it.
 
 ## 10. International Data Transfers
 
-If you are located outside of [Your Country], please note that your information may be transferred to and processed in [Your Country] where our servers are located.
+Your personal information may be transferred to and processed in countries where our infrastructure or service providers operate.
+
+Where required by applicable law, we implement appropriate safeguards to protect personal information during international processing and transfers.
 
 ## 11. Changes to This Privacy Policy
 
-We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy in the App and updating the "Last Updated" date.
+We may update this Privacy Policy periodically to reflect changes in application functionality, data practices, or legal requirements.
+
+Any updates will be reflected by revising the "Last Updated" date. Where appropriate, we may also provide notices within the App.
 
 ## 12. Contact Us
 
-If you have any questions about this Privacy Policy or our privacy practices, please contact us at:
+For questions about this Privacy Policy, your personal information, or requests relating to your privacy rights, please contact us:
 
-**Email:** GabyIawad@gmail.com 
-**Address:** [Your Address]  
+**Email:** GabyIawad@gmail.com  
 **Phone:** +96170115103
 
 ## 13. Additional Information
 
 ### 13.1 Emergency Use
-Priority notifications are intended for urgent communications. Users should not abuse this feature for non-emergency purposes.
+
+SOS Alert is designed to facilitate urgent communication between trusted contacts. It is not a replacement for police, ambulance, fire, or other official emergency services.
 
 ### 13.2 Trusted Contact Management
-You have full control over which contacts can send priority notifications. You can add or remove trusted contacts at any time through the App settings.
+
+Users can add or remove trusted contacts through available App settings.
 
 ### 13.3 Do Not Disturb Override
-The App's ability to bypass Do Not Disturb settings is limited to notifications from your pre-approved trusted contacts only.
+
+Priority notification delivery is intended for authorized trusted contacts and depends on supported device capabilities, permissions, and operating-system restrictions.
+
+### 13.4 Location Sharing in Emergency Alerts
+
+When location sharing is enabled, SOS Alert may include location information in emergency notifications to assist trusted contacts.
+
+Location availability and accuracy depend on device permissions, GPS availability, network connectivity, and operating-system restrictions.
+
+Users remain responsible for deciding whether to enable location sharing.
 
 ---
 
-**Note:** This privacy policy should be reviewed by a legal professional before implementation to ensure compliance with applicable laws and regulations in your jurisdiction.
+By using SOS Alert, you acknowledge that you have been informed of the data processing practices described in this Privacy Policy.
