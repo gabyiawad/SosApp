@@ -2,7 +2,7 @@
 # Privacy Policy
 
 **Effective Date:** July 7, 2025  
-**Last Updated:** November 5, 2026
+**Last Updated:** December 27, 2026
 
 ## 1. Introduction
 
@@ -124,6 +124,7 @@ No method of electronic transmission or storage can guarantee absolute security.
 We retain information according to its purpose and applicable retention requirements.
 
 - **Contact Information:** Retained while you use the App and for up to 30 days following account deletion.
+- **Sent and Received Alerts:** Sent and received alerts, including any location they contain, are automatically deleted from our active database after 90 days. Copies may remain in our backups for up to 7 more days.
 - **Notification Logs:** Retained for up to 90 days for service reliability and troubleshooting.
 - **Account Data:** Deleted within 30 days following account closure upon request, subject to applicable legal requirements.
 - **Location Information:** Location information included in an emergency alert may be retained as part of the associated alert record. Its retention and deletion follow the applicable alert-data retention practices. Location information shared with trusted contacts may remain accessible to those recipients independently of our systems.
